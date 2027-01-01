@@ -9,6 +9,7 @@ body{
 
 h1{
     text-align: center;
+    text-decoration: overline;
 }
 
 main{
@@ -38,6 +39,7 @@ button{
     padding: 8px;
     background-color: #701705;
     color: #F0F8ff;
+    height: 44px;
 }  
 ul{
     list-style: none;
@@ -51,7 +53,8 @@ li{
 
 footer{
     text-align: center;
-    font-size: 13px;
+    font-size: 20px;
+    padding-top: 5px;
 }
 
 li:hover{
@@ -68,4 +71,14 @@ main form{
 
 .header{
     text-decoration: underline;
+} 
+
+@media(min-width:560px){
+    h1{
+        font-size: 44px;
+        margin: 16px;
+    }
+    footer{
+        font-size: 25px;
+    }
 }
